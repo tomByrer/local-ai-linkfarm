@@ -32,6 +32,9 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 
  * https://github.com/Niko1221/Strata 12-24GB VRAM,  + 64GB sRAM, [prep helper](https://www.reddit.com/r/LocalLLM/comments/1xdkrt4/a_small_helper_to_run_your_own_qwen38flashnext/)
 
+### small
+ * https://github.com/Edge0-AI/Edge0 for Linux, macOS & phone, trained at 4bit
+
 ## dense
 
 ### Qwen3.8-27B+
@@ -84,15 +87,26 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 
 # MSC
 
+ * ROCm Strata for EXL3 quant https://github.com/nasone32/Strata-EXL3-fork
+
+## Prompts
+
+ * https://github.com/DietrichGebert/ponytail efficent?
+ * caveman: shorter
+
 ## tools
 
+### capture-tune
+ * https://github.com/sous-labs/songe
  * [LexiPanel](https://github.com/W61k3r/LexiPanel#lexipanel) captures local traffic to tune quants & engines
- * ROCm Strata for EXL3 quant https://github.com/nasone32/Strata-EXL3-fork
 
 ### drafters
 
  * https://github.com/eagle-hq/EAGLE-4
 
+## isolation
+
+ * https://github.com/pithings/unkernel WASM linux box
 
 ## AVI
 
