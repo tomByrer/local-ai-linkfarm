@@ -3,6 +3,11 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 
 <sub>Mostly focusing on less popular inference engines, models, and related tools & tips for hardware I & friends own: RTX3090, RTX30880, M4 MacMini, etc.  Opinionated, small scoped, & edited constantly currently. </sub>
 
+# FREE apis
+
+ * https://github.com/tashfeenahmed/freellmapi
+ 
+
 # RTX3090
 
 ## inference engines
@@ -99,6 +104,10 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 ### capture-tune
  * https://github.com/sous-labs/songe
  * [LexiPanel](https://github.com/W61k3r/LexiPanel#lexipanel) captures local traffic to tune quants & engines
+
+## code analysis
+
+ * https://github.com/zzet/gortex
 
 ### drafters
 
