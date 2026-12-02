@@ -21,6 +21,12 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 ### Inkling 2 Mini
 'new kid on the block`
 
+#### finetunes/quants
+
+ * https://huggingface.co/caveman-so/caveling-2-mini
+
+#### Engines
+
  * current fork of Basalt fork:  https://github.com/Artiik373/adamant
  * vLLM fork for RTX3090: https://github.com/Pento95/HyperInkling
  * llamma.cpp forks:
