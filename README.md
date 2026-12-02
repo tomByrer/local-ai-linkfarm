@@ -16,6 +16,11 @@ Link farm &amp; notes for using AI/LLM on local hardware.
 
  * rust: https://github.com/RustingStudio/RustingStrata
 
+#### Swarm
+(use many computers)
+
+ * https://superfluid.sh/
+
 ## MOE
 
 ### Inkling 2 Mini
