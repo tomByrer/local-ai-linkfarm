@@ -136,5 +136,8 @@ ComfyUI is the most supported & flexalbe runtime for AVI.  Use INT8_ConvRot quan
 
 ### unlocks
  * https://github.com/KohakuBlueleaf/KohakUnlock
+
+### drivers
+ * https://github.com/QuixiAI/nvdriver Linux OSS nVidia driver
 .
  
