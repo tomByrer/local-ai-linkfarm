@@ -8,7 +8,9 @@ Link farm &amp; notes for using AI/LLM on local hardware.
  * https://github.com/tashfeenahmed/freellmapi
  
 
-# RTX3090
+# RTX
+
+RTX3090, 3080, 4060...
 
 ## inference engines
 
